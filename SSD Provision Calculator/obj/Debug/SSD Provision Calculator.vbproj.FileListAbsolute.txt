@@ -1,0 +1,16 @@
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.exe.config
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.exe.manifest
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.application
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.exe
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.pdb
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\bin\Debug\SSD Provision Calculator.xml
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.vbprojAssemblyReference.cache
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD_Provision_Calculator.Form1.resources
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD_Provision_Calculator.Resources.resources
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.vbproj.GenerateResource.cache
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.vbproj.CoreCompileInputs.cache
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.exe.manifest
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.application
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.exe
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.xml
+C:\Users\Quincy\source\repos\SSD Provision Calculator\SSD Provision Calculator\obj\Debug\SSD Provision Calculator.pdb
